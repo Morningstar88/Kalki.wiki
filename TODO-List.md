@@ -18,6 +18,8 @@
 
 - Write mission statement. 
 
+- Add Global comments section.
+
 ## Marketing
 
 Design flyer with Angel. 
