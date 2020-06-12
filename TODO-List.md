@@ -10,6 +10,8 @@
 
 - Improve docs. 
 
+- Add Kalki Live feature. 
+
 - Post on Taipei/Taiwan expats. 
 
 - Fix navbar scrolling issue. 
