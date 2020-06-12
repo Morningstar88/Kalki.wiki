@@ -20,6 +20,10 @@
 
 - Add Global comments section.
 
+- Mission Statement on Hover. 
+
+- MP3 Mission statement on hover.
+
 ## Marketing
 
 Design flyer with Angel. 
