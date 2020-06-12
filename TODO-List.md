@@ -18,6 +18,8 @@
 
 - Write mission statement. 
 
+- Set text on a circle.
+
 - Add Global comments section.
 
 - Mission Statement on Hover. 
