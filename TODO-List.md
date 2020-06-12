@@ -10,6 +10,10 @@
 
 - Improve docs. 
 
+- Get working localized versions on Surge. 
+
+- Add localized urls. 
+
 - Get real Patreon Pitch up.
 
 https://docs.google.com/document/d/1KU7scwwwcqO1jUDj703TBR0FJUH_7oyetuy7NGqQ5O0/edit
