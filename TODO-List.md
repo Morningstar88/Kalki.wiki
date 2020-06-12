@@ -1,4 +1,6 @@
-Welcome!
+# Welcome!
+
+## APP
 
 - Add links to Patreon/ZecZec/Kickstarter projects. 
 
@@ -9,5 +11,16 @@ Welcome!
 - Improve docs. 
 
 - Post on Taipei/Taiwan expats. 
+
+- Fix navbar scrolling issue. 
+
+- Design Simple Deployment Workflow. 
+
+- Write mission statement. 
+
+## Marketing
+
+Design flyer with Angel. 
+
 
 
