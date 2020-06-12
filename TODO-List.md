@@ -10,6 +10,10 @@
 
 - Improve docs. 
 
+- Get real Patreon Pitch up.
+
+https://docs.google.com/document/d/1KU7scwwwcqO1jUDj703TBR0FJUH_7oyetuy7NGqQ5O0/edit
+
 - Add Kalki Live feature. 
 
 - Post on Taipei/Taiwan expats. 
