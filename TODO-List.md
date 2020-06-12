@@ -24,6 +24,8 @@ https://docs.google.com/document/d/1KU7scwwwcqO1jUDj703TBR0FJUH_7oyetuy7NGqQ5O0/
 
 - Write mission statement. 
 
+- Customize Patreon HTML
+
 - Set text on a circle.
 
 - Add Global comments section.
