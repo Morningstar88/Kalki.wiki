@@ -18,6 +18,8 @@ https://codepen.io/saurabh_jain007/pen/ddyPXj
 
 https://css-tricks.com/creating-non-rectangular-headers/
 
+http://jsfiddle.net/2bZAW/
+
 - Post on GLP. 
 
 - Translate on hover. 
