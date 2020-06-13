@@ -6,6 +6,14 @@
 
 - Add video modal.
 
+Codepen launch from thumbnails
+
+https://codepen.io/mattamyot/pen/dMGwyK
+
+Bulldog JSfiddle
+
+http://jsfiddle.net/dhavaljani/p88Lo31u/
+
 - Post on GLP. 
 
 - Translate on hover. 
