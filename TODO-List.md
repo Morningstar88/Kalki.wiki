@@ -10,6 +10,10 @@ Codepen launch from thumbnails
 
 https://codepen.io/mattamyot/pen/dMGwyK
 
+Video Hover effect
+
+https://codepen.io/saurabh_jain007/pen/ddyPXj
+
 ## Shaped Border Radius Header
 
 https://css-tricks.com/creating-non-rectangular-headers/
