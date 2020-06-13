@@ -18,6 +18,8 @@ http://jsfiddle.net/dhavaljani/p88Lo31u/
 
 - Translate on hover. 
 
+- Credit original codepen authors in footer. 
+
 - How to fund someone, how to raise money. 
 
 - Improve docs. 
