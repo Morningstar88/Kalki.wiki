@@ -8,6 +8,10 @@
 
 - Post on GLP. 
 
+- Translate on hover. 
+
+- How to fund someone, how to raise money. 
+
 - Improve docs. 
 
 - Get working localized versions on Surge. 
