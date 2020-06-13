@@ -4,15 +4,15 @@
 
 - Add links to Patreon/ZecZec/Kickstarter projects. 
 
-- Add video modal.
+## Add video modal.
 
 Codepen launch from thumbnails
 
 https://codepen.io/mattamyot/pen/dMGwyK
 
-Bulldog JSfiddle
+## Shaped Border Radius Header
 
-http://jsfiddle.net/dhavaljani/p88Lo31u/
+https://css-tricks.com/creating-non-rectangular-headers/
 
 - Post on GLP. 
 
